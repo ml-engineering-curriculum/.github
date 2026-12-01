@@ -10,7 +10,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](https://github.com/orgs/ml-engineering-curriculum/discussions)
-[![Repositories: 18](https://img.shields.io/badge/repositories-18-blue.svg)](https://github.com/orgs/ml-engineering-curriculum/repositories)
+[![Repositories: 24](https://img.shields.io/badge/repositories-24-blue.svg)](https://github.com/orgs/ml-engineering-curriculum/repositories)
 
 🌐 **Website:** [ml-engineering-curriculum.github.io](https://ml-engineering-curriculum.github.io/) · part of the [AI Career Curriculum](https://ai-curriculum-project.github.io/) · 📊 [Completeness matrix](https://github.com/ml-engineering-curriculum/.github/blob/main/COMPLETENESS_MATRIX.md)
 
@@ -20,8 +20,8 @@ This org covers **ML engineering** — *building and training* the models: data 
 
 **At a glance:**
 
-- 🏢 **18 curriculum repositories** (9 learning + 9 solutions)
-- 📚 **9 role tracks**
+- 🏢 **24 curriculum repositories** (12 learning + 12 solutions)
+- 📚 **12 role tracks**
 - 🧭 Ladder runs from **ML Engineer (L20)** to **Principal ML Engineer (L48)**, with four specialist tracks in between
 
 ## 🔗 Curriculum Family
@@ -60,6 +60,9 @@ One of 6 sibling orgs in the **AI Career Curriculum ecosystem**, organized by wh
 
 | Role | Focus | Repositories |
 |------|-------|--------------|
+| **Computer Vision Engineer** | Multi-view geometry and calibration, Detection, segmentation, and tracking, SLAM, SfM, and 3D reconstruction, Sensor fusion and non-RGB modalities, Ed | [📘 Learning](https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning) · [✅ Solutions](https://github.com/ml-engineering-curriculum/computer-vision-engineer-solutions) |
+| **Recommendation Systems Engineer** | Recommender architectures, Multi-stage ranking at scale, Engagement modeling and calibration, A/B testing and off-policy evaluation, Ads auctions and  | [📘 Learning](https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning) · [✅ Solutions](https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-solutions) |
+| **Robotics ML Engineer** | Robot learning foundations, Simulators, sim-to-real, and digital twins, Diffusion policies and imitation learning, Reinforcement learning for whole-bo | [📘 Learning](https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning) · [✅ Solutions](https://github.com/ml-engineering-curriculum/robotics-ml-engineer-solutions) |
 | **Staff Machine Learning Engineer** | Multi-team ML architecture, foundation-model training programs, ML platform strategy, capacity & TCO | [📘 Learning](https://github.com/ml-engineering-curriculum/staff-ml-engineer-learning) · [✅ Solutions](https://github.com/ml-engineering-curriculum/staff-ml-engineer-solutions) |
 | **Principal Machine Learning Engineer** | Org & industry ML strategy, north-star ML architecture, influence without authority, the technical bar | [📘 Learning](https://github.com/ml-engineering-curriculum/principal-ml-engineer-learning) · [✅ Solutions](https://github.com/ml-engineering-curriculum/principal-ml-engineer-solutions) |
 
