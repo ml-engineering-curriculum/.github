@@ -1,8 +1,8 @@
 # Completeness Matrix: ML Engineering Curriculum
 
-_Generated 2026-12-13 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
-**Overall: 86%** across 12 role tracks · 131/131 modules complete · 455/642 exercises solved
+**Overall: 92%** across 12 role tracks · 131/131 modules complete · 559/642 exercises solved
 
 | Role | Level | Modules | Learning | Solutions | Overall | Status |
 |---|---|---|---|---|---|---|
@@ -13,12 +13,12 @@ _Generated 2026-12-13 by `aicg org completeness`._
 | [NLP Engineer](https://github.com/ml-engineering-curriculum/nlp-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 13/13 | 100% | 100% | `██████████` 100% | Complete |
 | [Senior Machine Learning Engineer](https://github.com/ml-engineering-curriculum/senior-ml-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L30 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
 | [Training Pipeline Engineer](https://github.com/ml-engineering-curriculum/training-pipeline-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L35 | 10/10 | 100% | 100% | `██████████` 100% | Complete |
-| [Computer Vision Engineer](https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 12/12 | 100% | 42% | `███████░░░` 71% | In progress |
-| [Recommendation Systems Engineer](https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 13/13 | 100% | 39% | `███████░░░` 69% | In progress |
-| [Robotics ML Engineer](https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 12/12 | 100% | 34% | `███████░░░` 67% | In progress |
-| [Staff Machine Learning Engineer](https://github.com/ml-engineering-curriculum/staff-ml-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 10/10 | 100% | 51% | `████████░░` 76% | In progress |
+| [Computer Vision Engineer](https://github.com/ml-engineering-curriculum/computer-vision-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 12/12 | 100% | 85% | `█████████░` 93% | In progress |
+| [Recommendation Systems Engineer](https://github.com/ml-engineering-curriculum/recommendation-systems-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 13/13 | 100% | 76% | `█████████░` 88% | In progress |
+| [Robotics ML Engineer](https://github.com/ml-engineering-curriculum/robotics-ml-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 12/12 | 100% | 74% | `█████████░` 87% | In progress |
+| [Staff Machine Learning Engineer](https://github.com/ml-engineering-curriculum/staff-ml-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L40 | 10/10 | 100% | 86% | `█████████░` 93% | In progress |
 | [Principal Machine Learning Engineer](https://github.com/ml-engineering-curriculum/principal-ml-engineer-learning/blob/main/COMPLETENESS_MATRIX.md) | L48 | 6/6 | 100% | 0% | `█████░░░░░` 50% | In progress |
-| **Total** | | **131/131** | | | **86%** | |
+| **Total** | | **131/131** | | | **92%** | |
 
 ## How this is calculated
 
